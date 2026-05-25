@@ -2,7 +2,7 @@
 
 A personal finance tracker built with vanilla HTML, CSS, and JavaScript.
 
-**[Live Demo](https://yourusername.github.io/budget-tracker)** ← replace with your actual URL
+**[Live Demo](https://HueyLu.github.io/budget-tracker)**
 
 ---
 
